@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Stripe Dashboard (Sigma, Billing & Revenue Recognition)](https://stripe.com)**  
-
-  Industry-benchmark payments and revenue operations command center providing real-time gross volume, payout settlement tracking, dispute monitoring, SaaS MRR/churn analytics, and automated ASC 606 / IFRS 15 revenue schedules.
-
-
-
-- **[Intuit QuickBooks Online](https://intuit.com)**  
-
-  Ubiquitous cloud accounting and financial operations suite uniting automated bank feeds, invoicing, Accounts Payable/Receivable, cash-flow forecasting, payroll, and real-time P&L dashboards.
-
-
-
-- **[Xero](https://xero.com)**  
-
-  Cloud-native accounting and FinOps platform featuring automated daily bank reconciliation, short-term cash-flow snapshots, multi-currency ledgers, bill pay, and 1,000+ app integrations.
-
-
-
-- **[Oracle NetSuite](https://netsuite.com)**  
-
-  Comprehensive cloud ERP and financial operations platform offering role-based CFO/Controller dashboards, multi-subsidiary consolidation, order-to-cash, procure-to-pay, and real-time budget-vs-actual scorecards.
-
-
-
-- **[Sage Intacct](https://sage.com)**  
-
-  Cloud financial management platform celebrated for multi-dimensional General Ledger reporting, automated SaaS subscription billing, continuous consolidation, and real-time operational dashboards.
-
-
-
-- **[Puzzle.io](https://puzzle.io)**  
-
-  Modern AI-powered accounting software built for startups integrating natively with Stripe, Brex, Ramp, Gusto, and Mercury to automate accrual accounting, burn rate, cash runway, and ARR dashboards.
-
-
-
-- **[Rillet](https://rillet.com)**  
-
-  AI-native ERP and General Ledger designed for high-growth SaaS companies automating multi-entity accounting, Stripe/Salesforce revenue recognition, and real-time investor/board metrics.
-
-
-
-- **[Numeric](https://numeric.io)**  
-
-  AI-driven financial close and accounting operations platform uniting month-end close checklists, automated account reconciliations, Flux variance explanations, and technical accounting guidance.
-
-
-
-- **[Brex Dashboard](https://brex.com)**  
-
-  Unified corporate spend and treasury dashboard combining real-time card spend, automated receipt compliance, global reimbursements, bill pay, and direct ERP General Ledger sync.
-
-
-
-- **[Ramp Dashboard](https://ramp.com)**  
-
-  Finance automation command center displaying real-time departmental spend velocity, SaaS vendor duplicate alerts, automated receipt matching, bill approvals, and live accounting coding.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Stripe Dashboard (Sigma, Billing & Revenue Recognition)](https://stripe.com)** | Industry-benchmark payments and revenue operations command center providing real-time gross volume, payout settlement tracking, dispute monitoring, SaaS MRR/churn analytics, and automated ASC 606 / IFRS 15 revenue schedules. | **$10/mo** (Sigma, up to 250 charges, billed annually) or **$15/mo** (monthly) | **30-day free trial** for Sigma (no permanent free tier for Sigma; standard Dashboard is free with 2.9% + $0.30/txn processing) | **$159B valuation** (Feb 2026 tender); **~$6.8B net revenue** (2025) |
+| **[Intuit QuickBooks Online](https://intuit.com)** | Ubiquitous cloud accounting and financial operations suite uniting automated bank feeds, invoicing, Accounts Payable/Receivable, cash-flow forecasting, payroll, and real-time P&L dashboards. | **$20/mo** (Solopreneur) / **$38/mo** (Simple Start) | **$0/mo QuickBooks Free** (1 user, up to 2 custom invoices/mo); **30-day free trial** on paid tiers (credit card required) | **~$75B–$80B+ market cap** (Intuit); **$21.45B annual revenue** |
+| **[Ramp Dashboard](https://ramp.com)** | Finance automation command center displaying real-time departmental spend velocity, SaaS vendor duplicate alerts, automated receipt matching, bill approvals, and live accounting coding. | **$0/mo/user** (Free) / **$15/mo/user** + platform fee (Plus) | **$0/mo/user forever**: unlimited cards, basic T&E, bill pay, QBO/Xero sync (excludes NetSuite/Intacct & multi-entity) | **$78B valuation**; **>$2B annualized revenue (ARR)** |
+| **[Sage Intacct](https://sage.com)** | Cloud financial management platform celebrated for multi-dimensional General Ledger reporting, automated SaaS subscription billing, continuous consolidation, and real-time operational dashboards. | **~$11,000–$12,000/yr** base subscription (1 core user) | **No self-serve free tier or trial**; live customized product demos & guided tours only | **~£10.5B (~$13.3B) market cap** (Sage Group); **£2.78B annual revenue** (FY26) |
+| **[Oracle NetSuite](https://netsuite.com)** | Comprehensive cloud ERP and financial operations platform offering role-based CFO/Controller dashboards, multi-subsidiary consolidation, order-to-cash, procure-to-pay, and real-time budget-vs-actual scorecards. | **~$999/mo** base platform fee + **$125–$199/user/mo** | **No self-serve free tier or trial**; guided product demos & test-drive walkthroughs only | **$9.3B acquisition** by Oracle; **$1B+ quarterly revenue** ($4B+ annual run-rate) |
+| **[Xero](https://xero.com)** | Cloud-native accounting and FinOps platform featuring automated daily bank reconciliation, short-term cash-flow snapshots, multi-currency ledgers, bill pay, and 1,000+ app integrations. | **$27/mo** (Early / Starter plan) | **30-day free trial** (full access, no card required; Starter limits: 20 invoices/quotes & 5 bills/mo) | **~$8.9B–$9B USD market cap**; **~$1.5B–$1.58B USD annual revenue** |
+| **[Brex Dashboard](https://brex.com)** | Unified corporate spend and treasury dashboard combining real-time card spend, automated receipt compliance, global reimbursements, bill pay, and direct ERP General Ledger sync. | **$0/mo** (Essentials) / **$12/user/mo** (Premium) | **$0/mo forever** (Essentials): up to 2 corporate entities (1 global), 1 local card program, bill pay, reimbursements | **$5.15B acquisition** by Capital One (peak $12.3B); **~$700M annualized revenue** |
+| **[Rillet](https://rillet.com)** | AI-native ERP and General Ledger designed for high-growth SaaS companies automating multi-entity accounting, Stripe/Salesforce revenue recognition, and real-time investor/board metrics. | **~$20,000–$35,000/yr** (median **~$28,000/yr**) | **No self-serve free tier or trial**; personalized demo & custom quote via sales | **$1B valuation** (Series C) |
+| **[Numeric](https://numeric.io)** | AI-driven financial close and accounting operations platform uniting month-end close checklists, automated account reconciliations, Flux variance explanations, and technical accounting guidance. | **Custom quote-based** (previously **~$30/user/mo** Essentials) | **No permanent free tier**; structured PoC/trial evaluations coordinated via sales demo | **~$89M total funding**; **~$7.8M estimated ARR** |
+| **[Puzzle.io](https://puzzle.io)** | Modern AI-powered accounting software built for startups integrating natively with Stripe, Brex, Ramp, Gusto, and Mercury to automate accrual accounting, burn rate, cash runway, and ARR dashboards. | **$30/mo** (Starter, 1 seat) / **$72/mo** (Core, 5 seats) | **Free trial period** (previously free up to $20,000/mo transaction volume; Starter includes 25 lifetime AI credits) | **~$400K–$850K+ est. valuation** (early-stage private startup) |
 
 
 
