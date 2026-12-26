@@ -1,46 +1,46 @@
-# Awesome-Financial-Operations-Dashboard
+![Awesome Financial Operations Dashboard](assets/banner.svg)
 
-## Top Financial Operations Dashboard Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%2E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Financial-Operations-Dashboard?style=flat-square" alt="License"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Financial-Operations-Dashboard/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Financial Operations Dashboard
 
+**Curated List of SaaS / Commercial Products & Open-Source GitHub Projects for FinOps, Accounting & Revenue Operations**
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on FinOps & Revenue Operations Cockpits, Autonomous General Ledger & Continuous Close, Payment & Payout Reconciliation, Corporate Spend & Cash-Flow Visibility, SaaS ARR/MRR Metrics & Self-Service Financial BI*  
+*Focused on FinOps & Revenue Operations Cockpits, Autonomous General Ledger & Continuous Close, Payment & Payout Reconciliation, Corporate Spend & Cash-Flow Visibility, SaaS ARR/MRR Metrics, and Self-Service Financial BI.*
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS / commercial platforms** and **open-source projects** for **Financial Operations Dashboards**. These operational command centers, autonomous accounting suites, payment orchestration dashboards, and BI platforms unite billing, corporate spend, bank feeds, and General Ledger operations—delivering real-time cash burn and runway visibility, automated Stripe/bank payout reconciliation, month-end close checklists, Accounts Payable/Receivable workflows, and SaaS revenue metrics (ARR, NRR, churn, gross margin).
 
+---
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Financial Operations Dashboards**. These operational command centers, autonomous accounting suites, payment orchestration dashboards, and BI platforms unite billing, corporate spend, bank feeds, and General Ledger operations—delivering real-time cash burn and runway visibility, automated Stripe/bank payout reconciliation, month-end close checklists, Accounts Payable/Receivable workflows, and SaaS revenue metrics (ARR, NRR, churn, gross margin).
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+---
 
-**Examples** include Stripe Dashboard (Sigma & Revenue Recognition), Intuit QuickBooks Online, Xero, Oracle NetSuite, Sage Intacct, Puzzle.io, Rillet, Numeric, Brex Dashboard, and Ramp Dashboard (the category leaders). 
+## 📊 Sector Overview & Market Dynamics
 
+The global **Financial Operations (FinOps), Cloud Accounting, and Revenue Operations software market** is estimated at **$25B–$35B+ annually** (spanning ERP/GL, corporate spend management, and billing/reconciliation platforms) and is growing at a **12%–15% CAGR** as AI-native automation replaces manual month-end close workflows.
 
+The sector is **moderately fragmented** rather than winner-take-all: incumbent horizontal platforms (Intuit QuickBooks, Oracle NetSuite, Sage Intacct, Xero) dominate core General Ledger and SMB/mid-market accounting, while specialized high-growth challengers (Stripe, Ramp, Brex, Rillet, Numeric) capture high-value workflows in payments, corporate spend, and AI-assisted continuous close.
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, flagship open-source ERP & General Ledger suites (ERPNext, Odoo Community, Akaunting, Bigcapital, LedgerSMB), payment orchestration & metered billing cockpits (Hyperswitch, Lago, Kill Bill, Formance Ledger, TigerBeetle), month-end close & financial operations workbenches (Grist, Plane, Actual Budget, Firefly III), and BI/data-pipeline engines (Metabase, Apache Superset, Frappe Insights, Airbyte, dbt Core) — ideal for CFOs, FinOps leads, financial controllers, startup founders, and FinTech engineers.
+---
 
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,112 +55,117 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Numeric](https://numeric.io)** | AI-driven financial close and accounting operations platform uniting month-end close checklists, automated account reconciliations, Flux variance explanations, and technical accounting guidance. | **Custom quote-based** (previously **~$30/user/mo** Essentials) | **No permanent free tier**; structured PoC/trial evaluations coordinated via sales demo | **~$89M total funding**; **~$7.8M estimated ARR** |
 | **[Puzzle.io](https://puzzle.io)** | Modern AI-powered accounting software built for startups integrating natively with Stripe, Brex, Ramp, Gusto, and Mercury to automate accrual accounting, burn rate, cash runway, and ARR dashboards. | **$30/mo** (Starter, 1 seat) / **$72/mo** (Core, 5 seats) | **Free trial period** (previously free up to $20,000/mo transaction volume; Starter includes 25 lifetime AI credits) | **~$400K–$850K+ est. valuation** (early-stage private startup) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.*
 
+- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+  Real-time open-source operational dashboarding and observability platform for monitoring live checkout success rates, payment gateway latency, cloud FinOps spend, and daily revenue velocity.
 
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Enterprise open-source Business Intelligence platform layered over ERP and payment warehouses to visualize multi-entity P&L, working-capital ratios, and aged receivables/payables.
 
-- **[ERPNext (`frappe/erpnext` - Accounting, Billing & Financial Operations)](https://github.com)**  
+- **[Plane (`makeplane/plane`)](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+  Open-source workflow and project tracker widely used by accounting operations teams (Numeric close-checklist alternative) to orchestrate recurring Month-End Close tasks, owners, and due dates.
 
-  Flagship 100% open-source enterprise ERP uniting double-entry General Ledger, automated bank reconciliation, Accounts Payable/Receivable aging, multi-currency consolidation, cost-center budgets, and regional tax/e-invoicing compliance (including India GST).
-
-
-
-- **[Odoo Community Edition (`odoo/odoo` - Accounting, Expenses & Spreadsheet)](https://github.com)**  
-
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite featuring real-time accounting dashboards, bank synchronization, vendor bill OCR, employee expense approvals, subscription billing, and live spreadsheet KPIs.
 
-
-
-- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com)**  
-
-  Premier open-source payment orchestration switch and operations dashboard written in Rust (open-source Stripe Dashboard alternative) providing real-time payment analytics, smart routing, refunds, disputes, and settlement tracking across 40+ processors.
-
-
-
-- **[Lago (`getlago/lago`) & Kill Bill (`killbill/killbill`)](https://github.com)**  
-
-  Leading open-source metered billing, subscription management, and revenue operations platforms featuring real-time usage dashboards, automated invoicing, credit notes, and Stripe/Adyen/payment gateway sync.
-
-
-
-- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com)**  
-
-  Modern, high-speed open-source financial accounting and operations platform built with TypeScript, Node.js, and React offering double-entry ledgers, cash-flow dashboards, invoicing, and expense tracking.
-
-
-
-- **[Akaunting (`akaunting/akaunting`)](https://github.com)**  
-
-  Self-hosted open-source online accounting and FinOps suite built with Laravel and Vue.js providing interactive cash-flow cockpits, vendor bills, expense categorization, and multi-currency tax reporting.
-
-
-
-- **[Formance Ledger (`formancehq/ledger`) & TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com)**  
-
-  Programmable, double-entry open-source financial ledger engines written in Go and Zig powering real-time payment reconciliation, multi-party wallets, escrow holds, and auditable transaction flows.
-
-
-
-- **[Metabase (`metabase/metabase`)](https://github.com)**  
-
-  User-friendly open-source BI and FinOps dashboard platform empowering finance teams to build interactive cash-burn, runway, ARR/NRR, and payout-reconciliation scorecards with automated Slack/email digests.
-
-
-
-- **[Apache Superset (`apache/superset`) & Frappe Insights (`frappe/insights`)](https://github.com)**  
-
-  Enterprise open-source Business Intelligence platforms layered over ERP and payment warehouses to visualize multi-entity P&L, working-capital ratios, and aged receivables/payables.
-
-
-
-- **[Grist (`gristlabs/grist-core`)](https://github.com)**  
-
-  Modern open-source relational spreadsheet-database hybrid (Numeric/BlackLine close-workbook alternative) combining Excel-compatible and Python formulas, revision history, and live reconciliation tables.
-
-
-
-- **[Actual Budget (`actualbudget/actual`) & Firefly III (`firefly-iii/firefly-iii`)](https://github.com)**  
-
-  Local-first and self-hosted open-source cash-flow and ledger engines featuring rule-based transaction auto-categorization, multi-account statement reconciliation, and burn-rate dashboards.
-
-
-
-- **[Maybe Finance (`maybe-finance/maybe`)](https://github.com)**  
-
+- **[Maybe Finance (`maybe-finance/maybe`)](https://github.com/maybe-finance/maybe)** [![GitHub stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers)  
   Modern, sleek open-source wealth and financial operations OS built with Ruby on Rails delivering unified multi-account balance tracking, cash-flow analytics, and liability visualizations.
 
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+  User-friendly open-source BI and FinOps dashboard platform empowering finance teams to build interactive cash-burn, runway, ARR/NRR, and payout-reconciliation scorecards with automated Slack/email digests.
 
-
-- **[Plane (`makeplane/plane`) & OpenProject (`opf/openproject`)](https://github.com)**  
-
-  Open-source workflow and project trackers widely used by accounting operations teams (Numeric close-checklist alternative) to orchestrate recurring Month-End Close tasks, owners, and due dates.
-
-
-
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com)**  
-
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted open-source document management system with Tesseract OCR and ML auto-tagging—streamlining vendor invoice intake, receipt matching, and audit-ready voucher archiving.
 
+- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+  Premier open-source payment orchestration switch and operations dashboard written in Rust (open-source Stripe Dashboard alternative) providing real-time payment analytics, smart routing, refunds, disputes, and settlement tracking across 40+ processors.
 
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Flagship 100% open-source enterprise ERP uniting double-entry General Ledger, automated bank reconciliation, Accounts Payable/Receivable aging, multi-currency consolidation, cost-center budgets, and regional tax/e-invoicing compliance (including India GST).
 
-- **[Airbyte (`airbytehq/airbyte`) & dlt (`dlt-hub/dlt`)](https://github.com)**  
+- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+  Local-first, privacy-focused open-source cash-flow and envelope budgeting engine featuring rule-based transaction auto-categorization, multi-account statement reconciliation, and burn-rate dashboards.
 
-  Leading open-source ELT data ingestion platforms automatically syncing Stripe, Xero, QuickBooks, NetSuite, Shopify, and bank feeds into a unified FinOps warehouse.
+- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+  Self-hosted open-source personal and small-business financial manager with double-entry bookkeeping, automated rules, recurring transactions, and detailed cash-flow reporting.
 
+- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+  Leading open-source ELT data ingestion platform automatically syncing Stripe, Xero, QuickBooks, NetSuite, Shopify, and bank feeds into a unified FinOps warehouse.
 
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+  Universal semantic layer framework for building consistent SaaS ARR/MRR, ASC 606 revenue recognition, and payout-to-bank reconciliation metrics across BI tools and embedded dashboards.
 
-- **[dbt Core (`dbt-labs/dbt-core`) & Cube (`cube-js/cube`)](https://github.com)**  
+- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+  High-performance distributed financial accounting database written in Zig, purpose-built for mission-critical double-entry transaction processing at extreme scale.
 
-  Industry-standard open-source SQL transformation and universal semantic layer frameworks codifying SaaS ARR/MRR, ASC 606 revenue recognition, and payout-to-bank reconciliation models in Git.
+- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+  Industry-standard open-source SQL transformation framework codifying SaaS ARR/MRR, revenue recognition, and financial close models in Git with automated data tests.
 
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+  Modern open-source relational spreadsheet-database hybrid (Numeric/BlackLine close-workbook alternative) combining Excel-compatible and Python formulas, revision history, and live reconciliation tables.
 
+- **[Lago (`getlago/lago`)](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+  Leading open-source metered billing, subscription management, and revenue operations platform featuring real-time usage dashboards, automated invoicing, credit notes, and Stripe/Adyen/payment gateway sync.
 
-- **[Grafana (`grafana/grafana`) & Tremor (`tremorlabs/tremor`)](https://github.com)**  
+- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+  Open-source invoicing, expense tracking, and client payment portal supporting recurring billing, multi-currency, and 40+ payment gateways.
 
-  Real-time open-source operational dashboarding and React KPI card libraries for monitoring live checkout success rates, payment gateway latency, cloud FinOps spend, and daily revenue velocity.
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Self-hosted open-source online accounting and FinOps suite built with Laravel and Vue.js providing interactive cash-flow cockpits, vendor bills, expense categorization, and multi-currency tax reporting.
 
+- **[OpenCost (`opencost/opencost`)](https://github.com/opencost/opencost)** [![GitHub stars](https://img.shields.io/github/stars/opencost/opencost?style=social&color=white)](https://github.com/opencost/opencost/stargazers)  
+  CNCF open-source cloud FinOps cost monitoring and allocation engine providing real-time Kubernetes and multi-cloud infrastructure spend visibility.
 
+- **[Beancount (`beancount/beancount`)](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+  Double-entry plain-text accounting system in Python with strict validation, multi-currency support, and rich web UIs (like Fava) for auditable financial reporting.
 
-- **[OpenCost (`opencost/opencost`)](https://github.com)**
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+  Battle-tested open-source subscription billing and payments platform with plugin architecture for invoicing, dunning, entitlements, and revenue recognition.
+
+- **[Frappe Books (`frappe/books`)](https://github.com/frappe/books)** [![GitHub stars](https://img.shields.io/github/stars/frappe/books?style=social&color=white)](https://github.com/frappe/books/stargazers)  
+  Free, open-source desktop accounting software for small businesses and freelancers featuring double-entry bookkeeping, invoicing, and financial statements.
+
+- **[hledger (`simonmichael/hledger`)](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+  Robust, cross-platform plain-text accounting tool with CLI, TUI, and web interfaces for tracking cash flow, net worth, and multi-currency ledgers.
+
+- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+  Modern, high-speed open-source financial accounting and operations platform built with TypeScript, Node.js, and React offering double-entry ledgers, cash-flow dashboards, invoicing, and expense tracking.
+
+- **[Tremor (`tremorlabs/tremor`)](https://github.com/tremorlabs/tremor)** [![GitHub stars](https://img.shields.io/github/stars/tremorlabs/tremor?style=social&color=white)](https://github.com/tremorlabs/tremor/stargazers)  
+  Open-source React KPI card and chart library for building clean, responsive financial operations dashboards and executive scorecards.
+
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+  Programmable, double-entry open-source financial ledger engine written in Go powering real-time payment reconciliation, multi-party wallets, escrow holds, and auditable transaction flows.
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Open a Pull Request to add or update entries. Please keep descriptions factual, link to official sites or GitHub repositories, and follow the existing table/list format.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Financial-Operations-Dashboard&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Financial-Operations-Dashboard&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Financial Operations Dashboard**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and sharing it with your finance, FinOps, or engineering team
+- ☕ **Buying me a coffee** via my **[GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)**
+
+---
+
+## ⚠️ Disclaimer
+
+Pricing, free tier limits, valuations, and revenue figures are compiled from publicly available sources as of December 2026 and are subject to change. Always verify current terms directly with each vendor.
